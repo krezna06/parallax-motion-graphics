@@ -11,3 +11,7 @@ In [*Kabupaten Trenggalek*](https://www.threads.com/share/BAFy2puLqd), a fishing
 The guide breaks down the visual techniques, suggests tools, and includes a reusable prompt for a coding assistant. To adapt it, describe your subject and replace the bracketed values for duration, resolution, aspect ratio, and frame rate.
 
 For a 15-second vertical Reel, try 1080 × 1920 at 30 fps with the aspect ratio set to `auto`.
+
+## License
+
+This repository is licensed under the [MIT License](./LICENSE).
